@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C792EA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Najla+%F0%9F%91%8B;I+build+logistics+%26+transport+systems;I+make+slow+endpoints+fast+%E2%9A%A1;Currently+exploring+Kotlin+%F0%9F%93%B1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C792EA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Najla+%F0%9F%91%8B;I+build+logistics+%26+transport+systems;I+make+slow+endpoints+fast+%E2%9A%A1;PHP+%E2%80%A2+Laravel+%E2%80%A2+Kotlin+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </p>
 
@@ -26,7 +26,8 @@ I'm a **Backend Developer** who enjoys building systems that keep real operation
 - 💼 Building web systems for **logistics & transport operations**
 - 🔌 Designing **REST APIs** for orders, manifests and shipments
 - ⚡ Hunting down slow endpoints & timeouts, and tuning **PostgreSQL** queries
-- 🌱 Currently learning **backend architecture** and **Kotlin**
+- 📱 Also building with **Kotlin**
+- 🌱 Currently going deeper into **backend architecture**
 - 🎯 Goal: becoming a well-rounded **full-stack developer**
 
 <br clear="right" />
