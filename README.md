@@ -74,28 +74,16 @@ data class Developer(
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=najlaput16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=najlaput16&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=najlaput16&theme=tokyonight" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=najlaput16&theme=tokyonight" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=najlaput16&theme=tokyonight" alt="Top languages by commit" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=najlaput16&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=najlaput16&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/najlaput16/najlaput16/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/najlaput16/najlaput16/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/najlaput16/najlaput16/output/github-snake.svg" />
-  </picture>
 </p>
 
 <!-- Footer -->
