@@ -1,25 +1,24 @@
-<!-- Header -->
 <p align="center">
-  <img src="./header.svg" alt="Najla Putri Afifah - Backend Developer" width="100%" />
+  <img src="./header.svg" alt="Najla Putri Afifah - Backend Developer, PHP & Laravel" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C792EA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Najla+%F0%9F%91%8B;I+build+logistics+%26+transport+systems;I+make+slow+endpoints+fast+%E2%9A%A1;PHP+%E2%80%A2+Laravel+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=I+build+logistics+%26+transport+systems;I+make+slow+endpoints+fast;PHP+%E2%80%A2+Laravel" alt="I build logistics and transport systems" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=najlaput16&label=PROFILE+VIEWS&color=c792ea&style=for-the-badge" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/najla-putri-afifah"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:najlaaputriafifah@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/najla-putri-afifah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:najlaaputriafifah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=najlaput16&label=Profile+views&color=7c3aed&style=flat-square" alt="Profile views" />
 </p>
 
----
+<br />
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> About Me
+## About
 
-<img src="https://i.imgur.com/MUgmcsf.gif" alt="Cat coding" height="170" align="right" />
+<img src="https://i.imgur.com/MUgmcsf.gif" alt="Cat coding" height="150" align="right" />
 
 I'm a **Backend Developer** who enjoys building systems that keep real operations running.
 
@@ -27,64 +26,41 @@ I'm a **Backend Developer** who enjoys building systems that keep real operation
 - 🔌 Designing **REST APIs** for orders, manifests and shipments
 - ⚡ Hunting down slow endpoints & timeouts, and tuning **PostgreSQL** queries
 - 📱 Also building with **Kotlin**
-- 🌱 Currently going deeper into **backend architecture**
+- 🌱 Going deeper into **backend architecture**
 - 🎯 Goal: becoming a well-rounded **full-stack developer**
 
 <br clear="right" />
 
----
+## Tech Stack
 
-## 🛠️ Tech Stack
-
-<h4 align="center">💻 Languages & Frameworks</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,kotlin,js,jquery,html,css,bootstrap&theme=dark" alt="PHP, Laravel, Kotlin, JavaScript, jQuery, HTML, CSS, Bootstrap" />
-</p>
-
-<h4 align="center">🗄️ Databases & Caching</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="PostgreSQL, MySQL, Redis" />
-</p>
-
-<h4 align="center">🚢 DevOps & Deployment</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,jenkins&theme=dark" alt="Docker, Nginx, Jenkins" />
-</p>
-
-<h4 align="center">🧰 Tools</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,kotlin,js,jquery,html,css,bootstrap,postgres,mysql,redis,docker,nginx,jenkins,git,github,vscode,figma&perline=9&theme=dark" alt="PHP, Laravel, Kotlin, JavaScript, jQuery, HTML, CSS, Bootstrap, PostgreSQL, MySQL, Redis, Docker, Nginx, Jenkins, Git, GitHub, VS Code, Figma" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia" />
-  <img src="https://img.shields.io/badge/Pest-F472B6?style=for-the-badge&logo=php&logoColor=white" alt="Pest" />
-  <img src="https://img.shields.io/badge/PHPStan-1A1B27?style=for-the-badge&logo=php&logoColor=white" alt="PHPStan" />
-  <img src="https://img.shields.io/badge/Laravel_Pint-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Pint" />
+  <img src="https://img.shields.io/badge/Insomnia-161B22?style=flat-square&logo=insomnia&logoColor=A78BFA" alt="Insomnia" />
+  <img src="https://img.shields.io/badge/Pest-161B22?style=flat-square&logo=php&logoColor=A78BFA" alt="Pest" />
+  <img src="https://img.shields.io/badge/PHPStan-161B22?style=flat-square&logo=php&logoColor=A78BFA" alt="PHPStan" />
+  <img src="https://img.shields.io/badge/Laravel_Pint-161B22?style=flat-square&logo=laravel&logoColor=A78BFA" alt="Laravel Pint" />
 </p>
 
----
-
-## 📊 GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=najlaput16&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=najlaput16&theme=tokyonight" alt="GitHub stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=najlaput16&theme=tokyonight" alt="Top languages by commit" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=najlaput16&theme=github_dark" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=najlaput16&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <i>"Keep learning, keep building, and keep growing."</i> ✨
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=najlaput16&theme=github_dark" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=najlaput16&theme=github_dark" alt="Top languages by commit" />
 </p>
 
 <p align="center">
-  <img src="./footer.svg" alt="" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=najlaput16&background=0D1117&border=30363D&ring=7C3AED&fire=06B6D4&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+</p>
+
+<br />
+
+<p align="center">
+  <sub><i>Keep learning, keep building, and keep growing.</i></sub>
 </p>
