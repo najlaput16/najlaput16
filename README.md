@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Najla%20Putri%20Afifah&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20PHP%20%26%20Laravel&descSize=20&descAlignY=56" alt="Header" width="100%" />
+  <img src="./header.svg" alt="Najla Putri Afifah - Backend Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -92,5 +92,5 @@ data class Developer(
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" width="100%" />
+  <img src="./footer.svg" alt="" width="100%" />
 </p>
