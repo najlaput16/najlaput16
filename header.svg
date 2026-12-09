@@ -1,5 +1,5 @@
-
-      <svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
         width="854"
         height="220"
         xmlns="http://www.w3.org/2000/svg"
@@ -43,7 +43,7 @@
           </animate>
         </path>
       </g>
-         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="36%" class="text" style="fill:#ffffff;" stroke="#none" stroke-width="1" >Najla Putri Afifah</text>
-        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="56%" class="desc" style="fill:#ffffff;">Backend Developer • PHP & Laravel</text>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="36%" class="text" style="fill:#ffffff;" stroke="none" stroke-width="1" >Najla Putri Afifah</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="56%" class="desc" style="fill:#ffffff;">Backend Developer • PHP &amp; Laravel</text>
       </svg>
     
