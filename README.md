@@ -21,22 +21,15 @@
 
 <img src="https://i.imgur.com/MUgmcsf.gif" alt="Cat coding" height="170" align="right" />
 
-```kotlin
-data class Developer(
-    val name: String = "Najla Putri Afifah",
-    val role: String = "Backend Developer",
-    val building: List<String> = listOf(
-        "Web systems for logistics & transport operations",
-        "REST APIs for orders, manifests and shipments"
-    ),
-    val loves: List<String> = listOf(
-        "Hunting down slow endpoints & timeouts",
-        "Tuning PostgreSQL queries and indexes"
-    ),
-    val learning: List<String> = listOf("Backend architecture", "Kotlin"),
-    val goal: String = "Well-rounded full-stack developer"
-)
-```
+I'm a **Backend Developer** who enjoys building systems that keep real operations running.
+
+- 💼 Building web systems for **logistics & transport operations**
+- 🔌 Designing **REST APIs** for orders, manifests and shipments
+- ⚡ Hunting down slow endpoints & timeouts, and tuning **PostgreSQL** queries
+- 🌱 Currently learning **backend architecture** and **Kotlin**
+- 🎯 Goal: becoming a well-rounded **full-stack developer**
+
+<br clear="right" />
 
 ---
 
